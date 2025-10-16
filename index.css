@@ -1,0 +1,49 @@
+/* Estilo general del cuerpo */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+
+    /* Fondo con imagen */
+    background-color: #222020; /* Color de fondo por si la imagen no carga */
+    background-image: url('index2.png');
+    background-size: cover;            /* Ajusta la imagen para cubrir todo */
+    background-position: center;       /* Centra la imagen */
+    background-repeat: no-repeat;      /* Evita que se repita */
+
+    /* Centrado del contenido */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.panel {
+    background-color: rgb(39, 37, 37);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+
+.panel button {
+    margin: 10px;
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+}
+
+
+button.discord {
+    background-color: #5865F2;
+}
+
+
+button.youtube {
+    background-color: #FF0000;
+}
